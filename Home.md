@@ -6,4 +6,3 @@ Have you ever been given a microstrip transmission line and had no way of calcul
 Note: considers the trace to be infinitesimally thin.
 
 "An Aggie does not lie, cheat, steal or tolerate those who do"
-![trash](https://imgur.com/4s9jxYi)
